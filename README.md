@@ -34,8 +34,6 @@ We provide the main results of each RQ. Please refer to the paper for more detai
 | VulEUT | 29/43 | 19/25 | 48/68 | 70.59% |
 | **VulTrigger** | **36/43** | **21/25** | **57/68** | **83.82%** |
 
-![RQ1](./figs/RQ1.png)
-
 2. RQ2 first evaluates the contribution of VulTrigger's key components and agent configurations through ablation studies.
 
 | Variant | Confirmed | Success Rate | Absolute Drop |
@@ -49,8 +47,6 @@ We provide the main results of each RQ. Please refer to the paper for more detai
 | w/o Path Analysis + Blackboard Coordination | 32/68 | 47.06% | 36.76 pp |
 | Single-Agent Variant | 34/68 | 50.00% | 33.82 pp |
 
-![RQ2 components](./figs/RQ2_a.png)
-
 It then compares different prompting strategies to measure their impact on test-generation effectiveness.
 
 | Prompt Strategy | Confirmed | Success Rate | Drop |
@@ -61,8 +57,6 @@ It then compares different prompting strategies to measure their impact on test-
 | Template-based Prompting | 41/68 | 60.29% | 23.53 pp |
 | Step-by-step Prompting | 45/68 | 66.18% | 17.65 pp |
 
-![RQ2 prompting](./figs/RQ2_b.png)
-
 3. RQ3 evaluates VulTrigger with different LLM backends to analyze the impact of model choice.
 
 | LLM | Java | Python | Overall | Success Rate |
@@ -72,5 +66,3 @@ It then compares different prompting strategies to measure their impact on test-
 | **Claude-3.5-Sonnet** | **36/43** | **21/25** | **57/68** | **83.82%** |
 | DeepSeek-V3 | 28/43 | 20/25 | 48/68 | 70.59% |
 | Qwen-Max | 21/43 | 19/25 | 40/68 | 58.82% |
-
-![RQ3](./figs/RQ3.png)
