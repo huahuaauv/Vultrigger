@@ -1,0 +1,33 @@
+# Local toolchain (large; regenerate with scripts or manual download)
+tools/jdk8/
+tools/apache-maven-*/
+tools/_extract_jdk/
+*.zip
+
+# LLM secrets (use *.example.json / *.env.example in repo)
+config/llm_config.json
+config/qwen.env
+config/dashscope.env
+.env
+cache/*
+codeql/*
+config/*
+outputs/**
+!outputs/.gitkeep
+scripts/*
+!scripts/run_*.py
+!scripts/build_*.py
+!scripts/select_test_paths.py
+!scripts/check_codeql_env.py
+!scripts/test_dashscope_once.py
+!scripts/analyze_*.py
+tools/*
+dataset/**
+!dataset/README.md
+!dataset/raw/
+!dataset/raw/.gitkeep
+!dataset/metadata/
+!dataset/metadata/.gitkeep
+!dataset/processed/
+!dataset/processed/.gitkeep
+logs/*
